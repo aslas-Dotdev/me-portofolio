@@ -1,0 +1,1 @@
+ici je dis en quoi le code sera constituer et je donne l'importance du code. bref, 
